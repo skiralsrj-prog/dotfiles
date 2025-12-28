@@ -1,0 +1,6 @@
+alias ll='ls -alF'
+alias la='ls -A'
+alias gs='git status'
+alias gc='git commit'
+alias gp='git push'
+alias gd='git diff'
